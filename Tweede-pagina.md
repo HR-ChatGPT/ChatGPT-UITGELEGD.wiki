@@ -1,1 +1,1 @@
-Link xxx
+Link {HOME}(https://github.com/HR-ChatGPT/ChatGPT-UITGELEGD/wiki)
